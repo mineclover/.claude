@@ -1,0 +1,19 @@
+logs/
+ide/
+local/
+backups/
+config/
+projects/
+shell-snapshots/
+todos/
+.cursor/
+todos/
+statsig/
+
+
+.credentials.json
+.update_check
+settings.local.json
+
+
+# .superclaude-metadata.json

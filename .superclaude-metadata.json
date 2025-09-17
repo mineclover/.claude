@@ -1,0 +1,90 @@
+{
+  "components": {
+    "agents": {
+      "agents_count": 15,
+      "agents_list": [
+        "backend-architect.md",
+        "business-panel-experts.md",
+        "devops-architect.md",
+        "frontend-architect.md",
+        "learning-guide.md",
+        "performance-engineer.md",
+        "python-expert.md",
+        "quality-engineer.md",
+        "refactoring-expert.md",
+        "requirements-analyst.md",
+        "root-cause-analyst.md",
+        "security-engineer.md",
+        "socratic-mentor.md",
+        "system-architect.md",
+        "technical-writer.md"
+      ],
+      "category": "agents",
+      "installed_at": "2025-09-18T03:15:21.090491",
+      "version": "4.1.1"
+    },
+    "commands": {
+      "category": "commands",
+      "files_count": 17,
+      "installed_at": "2025-07-19T22:05:12.296633",
+      "version": "3.0.0"
+    },
+    "core": {
+      "category": "core",
+      "files_count": 9,
+      "installed_at": "2025-07-19T22:05:12.289099",
+      "version": "3.0.0"
+    },
+    "mcp": {
+      "category": "integration",
+      "installed_at": "2025-09-18T03:16:32.543820",
+      "servers_count": 6,
+      "version": "4.1.1"
+    },
+    "mcp_docs": {
+      "files_count": 5,
+      "installed": true,
+      "servers_documented": [
+        "sequential-thinking",
+        "context7",
+        "magic",
+        "playwright",
+        "serena",
+        "morphllm"
+      ],
+      "version": "4.1.1"
+    },
+    "modes": {
+      "files_count": 6,
+      "installed": true,
+      "version": "4.1.1"
+    }
+  },
+  "framework": {
+    "components": [
+      "core"
+    ],
+    "description": "AI-enhanced development framework for Claude Code",
+    "installation_type": "global",
+    "name": "SuperClaude",
+    "version": "3.0.0"
+  },
+  "mcp": {
+    "auto_update": false,
+    "enabled": true,
+    "servers": [
+      "sequential-thinking",
+      "context7",
+      "magic",
+      "playwright",
+      "serena",
+      "morphllm"
+    ]
+  },
+  "superclaude": {
+    "auto_update": false,
+    "enabled": true,
+    "profile": "default",
+    "version": "3.0.0"
+  }
+}
